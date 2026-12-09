@@ -386,9 +386,23 @@ section {
   gap: 20px;
 }
 
+
 .contact-links a {
+  display: inline-block;
   color: var(--gold);
   font-weight: 600;
+  text-decoration: none;
+  padding: 10px 16px;
+  border: 1px solid var(--gold);
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.contact-links a:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
+
 }
 
 /* Footer */
